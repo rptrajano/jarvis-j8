@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jarvis J8 — teste de clima animado</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Arial,sans-serif;background:#08111d;color:#edf4fb}
+body{padding:clamp(14px,3vw,32px);display:flex;flex-direction:column;gap:18px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(18px,3vw,26px);margin:0;font-weight:600}.sub{color:#9fb2c6;font-size:13px;margin-top:5px}
+.stage{width:100%;min-height:360px;height:min(68vh,620px);border:1px solid #2a3b50;border-radius:22px;padding:clamp(12px,2vw,22px);background:linear-gradient(145deg,#14263a,#0d1725);display:flex;align-items:stretch;justify-content:stretch;overflow:hidden}
+.anemlo-widget{width:100%;max-width:none;min-width:0}
+.note{font-size:12px;line-height:1.5;color:#91a6bb;max-width:900px}
+a{color:#a8d5ff}
+@media(max-height:500px) and (orientation:landscape){body{padding:10px;gap:8px}.stage{height:72vh;min-height:240px}h1{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div><h1>JARVIS J8 · Teste de cenário meteorológico</h1><div class="sub">Widget independente — a versão V6 do painel permanece intacta.</div></div></header>
+<main class="stage">
+  <div class="anemlo-widget" data-theme="dark" data-unit="c" data-ambient="scene" data-refresh="600"></div>
+</main>
+<div class="note">Este teste usa localização automática do widget. A animação acompanha a condição meteorológica detectada. O cartão é independente do painel principal e pode exibir uma identificação da Anemlo. Se a localização automática não funcionar, a demonstração ainda pode ser aberta no site do desenvolvedor: <a href="https://anemlo.wayfield.dev/widget" target="_blank" rel="noopener">Anemlo — demonstração ao vivo</a>.</div>
+<script src="https://anemlo.wayfield.dev/widget.js" defer></script>
+</body></html>
